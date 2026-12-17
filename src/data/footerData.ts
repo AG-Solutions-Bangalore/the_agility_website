@@ -6,12 +6,17 @@ export const footerData = {
       {
         icon: "/images/home/footerSocialIcon/facebook.svg",
         dark_icon: "/images/home/footerSocialIcon/facebook_dark.svg",
-        link: "https://www.facebook.com/profile.php?id=61592102432019"
+        link: "https://www.facebook.com/share/18bACfeMHB/"
       },
       {
         icon: "/images/home/footerSocialIcon/instagram.svg",
         dark_icon: "/images/home/footerSocialIcon/instagram_dark.svg",
-        link: "https://www.instagram.com/the_agility_official?srtk=MTdwZXg4NDlidXlwYg=="
+        link: "https://www.instagram.com/the_agility_official/"
+      },
+      {
+        icon: "/images/home/footerSocialIcon/linkedin.svg",
+        dark_icon: "/images/home/footerSocialIcon/linkedin_dark.svg",
+        link: "https://www.linkedin.com/company/the-agility/posts/"
       }
     ]
   },
