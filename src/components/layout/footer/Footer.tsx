@@ -13,12 +13,12 @@ const quickLinks = [
 ];
 
 const Footer = () => {
-  // Only Facebook and Instagram social links
   const socialLinks =
     footerData?.brand?.socialLinks?.filter(
       (item) =>
         item.link.toLowerCase().includes("facebook") ||
-        item.link.toLowerCase().includes("instagram")
+        item.link.toLowerCase().includes("instagram") ||
+        item.link.toLowerCase().includes("linkedin")
     ) || [];
 
   return (
@@ -37,7 +37,9 @@ const Footer = () => {
             <div className="flex items-center gap-3 pt-1">
               {socialLinks.map((item, index) => {
                 const isFb = item.link.toLowerCase().includes("facebook");
-                const label = isFb ? "Facebook" : "Instagram";
+                const isInsta = item.link.toLowerCase().includes("instagram");
+                const isLinkedIn = item.link.toLowerCase().includes("linkedin");
+                const label = isFb ? "Facebook" : isInsta ? "Instagram" : "LinkedIn";
                 return (
                   <a
                     key={index}

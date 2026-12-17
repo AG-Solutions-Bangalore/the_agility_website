@@ -147,28 +147,28 @@ export const creativeMindList: creativeMind[] = [
     name: 'Logan Dang',
     position: 'WordPress Developer',
     twitterLink: 'https://x.com/',
-    linkedinLink: 'https://in.linkedin.com/',
+    linkedinLink: 'https://www.linkedin.com/company/the-agility/posts/',
   },
   {
     image: '/images/home/creative/creative_img_2.png',
     name: 'Ana Belić',
     position: 'Social Media Specialist',
     twitterLink: 'https://x.com/',
-    linkedinLink: 'https://in.linkedin.com/',
+    linkedinLink: 'https://www.linkedin.com/company/the-agility/posts/',
   },
   {
     image: '/images/home/creative/creative_img_3.png',
     name: 'Brian Hanley',
     position: 'Product Designer',
     twitterLink: 'https://x.com/',
-    linkedinLink: 'https://in.linkedin.com/',
+    linkedinLink: 'https://www.linkedin.com/company/the-agility/posts/',
   },
   {
     image: '/images/home/creative/creative_img_4.png',
     name: 'Darko Stanković',
     position: 'UI Designer',
     twitterLink: 'https://x.com/',
-    linkedinLink: 'https://in.linkedin.com/',
+    linkedinLink: 'https://www.linkedin.com/company/the-agility/posts/',
   },
 ]
 
